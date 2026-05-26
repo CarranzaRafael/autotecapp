@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "555754580116",
+    "project_id": "autotecapp",
+    "storage_bucket": "autotecapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:555754580116:android:1cd4b1df9a3575a2036c81",
+        "android_client_info": {
+          "package_name": "com.example.autotecapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDa9SBsiEZ7GMEnyz00gDMtMa4cEOEq04g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
